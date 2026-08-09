@@ -13,12 +13,8 @@ I’m currently building my own startup and developing high-performance web syst
 ## 🌐 Where to find me
 
 <p align="left">
-  <a href="https://github.com/gabrielmjustino">
-    <img src="https://img.shields.io/badge/GitHub-gabrielmjustino-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://instagram.com/gabrielmoraisjustino_">
-    <img src="https://img.shields.io/badge/Instagram-@gabrielmoraisjustino_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielmjustino&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielmjustino&layout=compact&theme=tokyonight" />
 </p>
 
 ---
